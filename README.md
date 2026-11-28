@@ -1,2 +1,2 @@
 # StudentXchange-App
-Worked primarily in the business analyst role to discover insight and build a review on the success of StudentXchange a marketplace place built for Eduvos students
+I worked primarily as the Business Analyst at Hack2Market, where we built a solution StudentXchange that connects student entrepreneurs to other students, building an innovative e-commerce space for students at Eduvos. I was tasked with discovering insights and building a review of the success of StudentXchange using data analysis and machine learning to help prospects, which led to insights that were included in the report
